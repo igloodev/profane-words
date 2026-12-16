@@ -62,7 +62,3 @@ One word or phrase per entry. Prefer words that are offensive in almost any cont
 ## Credits
 
 The English list comes from [zautumnz/profane-words](https://github.com/zautumnz/profane-words) by Autumn Z.
-
-## License
-
-[WTFPL](LICENSE.md), same as the original list.
