@@ -1,0 +1,15 @@
+{
+  "name": "@igloodev/profane-words",
+  "description": "Profane and offensive words in English, Hindi, Hinglish (romanized Hindi) and Malay, for moderating usernames and text.",
+  "version": "3.0.0",
+  "license": "WTFPL",
+  "main": "index.js",
+  "files": ["index.js", "words.json", "words/"],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node scripts/build.js --check"
+  },
+  "repository": { "type": "git", "url": "https://github.com/igloodev/profane-words.git" },
+  "homepage": "https://github.com/igloodev/profane-words#readme",
+  "keywords": ["profanity", "profane-words", "bad-words", "wordlist", "moderation", "hindi", "hinglish", "malay", "india"]
+}
